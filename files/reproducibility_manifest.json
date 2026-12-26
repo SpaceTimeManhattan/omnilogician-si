@@ -1,0 +1,56 @@
+{
+  "manifest": "PIOLC Volume 1 Charter & Public Portal Specification reproducibility manifest",
+  "publication_masthead": "Proceedings of the Interdomain Omni-Logic Colloquium (PIOLC)",
+  "publication_masthead_subtitle": "Human & Synthetic Peer Review Standard (HEXAD-SPR v1.0)",
+  "document_id": "PIOLC-VOL1-CHARTER-PORTAL-SPEC-v1.0",
+  "generated": "2026-12-25 America/New_York",
+  "hash_algorithm": "SHA-256",
+  "deliverables": [
+    {
+      "file": "PIOLC_VOL1_CHARTER_AND_PORTAL_SPEC.md",
+      "path": "/workspace/piolc_charter/PIOLC_VOL1_CHARTER_AND_PORTAL_SPEC.md",
+      "bytes": 27517,
+      "sha256": "b3bb8719c7519618b5555832f02e0bc7ef0b34f3eb9888d346c0a76da3f12990"
+    },
+    {
+      "file": "piolc_portal_schema.json",
+      "path": "/workspace/piolc_charter/piolc_portal_schema.json",
+      "bytes": 25288,
+      "sha256": "4fa82ece37fe11133458b786e50852369a719c0ee47da697e6c37afa27dfcfd0"
+    },
+    {
+      "file": "PIOLC_VOL1_CHARTER_AND_PORTAL_SPEC.tex",
+      "path": "/workspace/piolc_charter/PIOLC_VOL1_CHARTER_AND_PORTAL_SPEC.tex",
+      "bytes": 33103,
+      "sha256": "976954d177999efc378fb61cac2d68d3c53bcc734b8c865ad637f99aad1543a2"
+    },
+    {
+      "file": "PIOLC_VOL1_CHARTER_AND_PORTAL_SPEC.pdf",
+      "path": "/workspace/piolc_charter/PIOLC_VOL1_CHARTER_AND_PORTAL_SPEC.pdf",
+      "bytes": 101155,
+      "sha256": "4bc0d4626f3f60f7b36e8b6869ea515d762af950fcbbc2f9c8df5057ef52cb94"
+    }
+  ],
+  "charter_pdf_pages": 8,
+  "charter_pdf_format": "Letter, dual-column (twocolumn) with full-spread table* tables; vector text, embedded fonts, 0 raster images",
+  "aligned_standard": {
+    "registry": "/workspace/hexad_spr_standard/HEXAD_SPR_STANDARD_QA_REGISTRY.json",
+    "registry_sha256": "6797d958adb5ce78b0c6015551bbbbbca04e42159c7370a5e7184b0ea1e4d925",
+    "appendix_pdf": "/workspace/hexad_spr_standard/HEXAD_SPR_STANDARD_APPENDIX.pdf",
+    "appendix_pdf_sha256": "dc6d34fa65209d88e80bce85a3300fd1fce736cd3b56e9d90962c1bc3094e518",
+    "core_domains": 11,
+    "verification_qa": 132,
+    "totalintellect_si_qa": 220,
+    "total_qa": 352,
+    "gated_extension": "Medical / Intratumoral (GATED, contingent on the BepiColombo empirical verification gate)"
+  },
+  "review_status": {
+    "track_1": "SYNTHETIC_VERIFIED applies only to mechanical checks (source hashes, count reconciliation, schema validation, vector-PDF inspection)",
+    "track_2": "AWAITING_HUMAN_REVIEW"
+  },
+  "source_directories_unchanged": {
+    "/workspace/hexad_spr_standard/": true,
+    "/workspace/perfect_math_rev13_final_archive/": true
+  },
+  "note": "This manifest does not hash itself."
+}
