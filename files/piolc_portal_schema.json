@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://unifiedfieldsystems.com/piolc/v1/piolc_portal_schema.json",
-  "title": "PIOLC Public Portal Schema v1.0",
-  "description": "Machine-readable schema for Proceedings of the Interdomain Omni-Logic Colloquium (PIOLC) submissions, Two-Track review receipts, and Public Counterexample Docket entries. Aligned with HEXAD-SPR v1.0 (registry HEXAD-SPR-STANDARD-QA-REGISTRY-v1.0). Exact counts only; no manufactured validity percentage.",
+  "title": "PIOLCJC Public Portal Schema v1.0",
+  "description": "Machine-readable schema for Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference (PIOLCJC) submissions, Two-Track review receipts, and Public Counterexample Docket entries. Aligned with HEXAD-SPR v1.0 (registry HEXAD-SPR-STANDARD-QA-REGISTRY-v1.0). Exact counts only; no manufactured validity percentage.",
   "oneOf": [
     {
       "$ref": "#/$defs/submission"
@@ -209,7 +209,7 @@
         },
         "compatibility_statement": {
           "type": "string",
-          "description": "States that the PIOLC Colloquium Preprint & Verification Monograph is not exclusive journal publication and does not interfere with the external review."
+          "description": "States that the PIOLCJC Colloquium Preprint & Verification Monograph is not exclusive journal publication and does not interfere with the external review."
         }
       }
     },
@@ -1064,5 +1064,28 @@
         }
       }
     }
+  },
+  "x-publication": {
+    "official_title": "Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference (PIOLCJC)",
+    "acronym": "PIOLCJC",
+    "former_masthead": "Proceedings of the Interdomain Omni-Logic Colloquium (PIOLC)",
+    "publisher": "Unified Field Systems LLC",
+    "founder": "Jered McClain",
+    "founder_orcid": "0009-0005-6185-3749",
+    "portal": "https://omnilogician.si/",
+    "stable_charter_urls": [
+      "https://omnilogician.si/vol1/piolc-charter/",
+      "https://omnilogician.si/vol1/piolcjc-charter/"
+    ],
+    "identifier_note": "Machine identifiers that begin with PIOLC (record_type constants, submission and counterexample ID patterns, the /api/piolc/v1 base path and the piolc verify command) are stable identifiers and are unchanged by the PIOLCJC masthead update."
+  },
+  "x-dual-journal-incumbent-conference-model": {
+    "name": "Dual Journal & Incumbent Conference Track",
+    "policy": "Every submission accepted through the PIOLCJC review tracks receives both a formal journal publication in Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference and an incumbent conference proceedings and presentation credit in the annual Interdomain Omni-Logic Colloquium Conference.",
+    "journal_record": "Formal journal publication in Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference",
+    "conference_record": "Incumbent conference proceedings and presentation credit in the annual Interdomain Omni-Logic Colloquium Conference",
+    "crossref_doi_registration": "Administered under Unified Field Systems LLC; covers both journal articles and conference proceedings records. No DOI is assigned until the Crossref DOI prefix is issued.",
+    "review_status_rule": "Both records carry the Track 1 and Track 2 status tags side by side; Track 1 SYNTHETIC_VERIFIED never implies Track 2 HUMAN_REVIEWED.",
+    "preprint_rule": "A Colloquium Preprint & Verification Monograph is not an accepted submission and does not receive the dual credit until it is accepted through the PIOLCJC review tracks."
   }
 }

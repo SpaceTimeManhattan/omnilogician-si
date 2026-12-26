@@ -1,37 +1,37 @@
 {
-  "manifest": "PIOLC Volume 1 Charter & Public Portal Specification reproducibility manifest",
-  "publication_masthead": "Proceedings of the Interdomain Omni-Logic Colloquium (PIOLC)",
+  "manifest": "PIOLCJC Volume 1 Charter & Public Portal Specification reproducibility manifest",
+  "publication_masthead": "Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference (PIOLCJC)",
   "publication_masthead_subtitle": "Human & Synthetic Peer Review Standard (HEXAD-SPR v1.0)",
   "document_id": "PIOLC-VOL1-CHARTER-PORTAL-SPEC-v1.0",
-  "generated": "2026-12-25 America/New_York",
+  "generated": "2026-12-26 America/New_York",
   "hash_algorithm": "SHA-256",
   "deliverables": [
     {
       "file": "PIOLC_VOL1_CHARTER_AND_PORTAL_SPEC.md",
       "path": "/workspace/piolc_charter/PIOLC_VOL1_CHARTER_AND_PORTAL_SPEC.md",
-      "bytes": 27517,
-      "sha256": "b3bb8719c7519618b5555832f02e0bc7ef0b34f3eb9888d346c0a76da3f12990"
+      "bytes": 30390,
+      "sha256": "a35826e3358c85c8a4761ecb4dbf5fbc88ee8b2e274d83174b4ad14fe7f9ebed"
     },
     {
       "file": "piolc_portal_schema.json",
       "path": "/workspace/piolc_charter/piolc_portal_schema.json",
-      "bytes": 25288,
-      "sha256": "4fa82ece37fe11133458b786e50852369a719c0ee47da697e6c37afa27dfcfd0"
+      "bytes": 27403,
+      "sha256": "51fe4397e9d0583a0e438a88c61e7376ddd4379f0d7265e8e7bfbf99d5e88b6f"
     },
     {
       "file": "PIOLC_VOL1_CHARTER_AND_PORTAL_SPEC.tex",
       "path": "/workspace/piolc_charter/PIOLC_VOL1_CHARTER_AND_PORTAL_SPEC.tex",
-      "bytes": 33103,
-      "sha256": "976954d177999efc378fb61cac2d68d3c53bcc734b8c865ad637f99aad1543a2"
+      "bytes": 36213,
+      "sha256": "ef55a8c67a0fa892e3b136e76fe2c43edcb5bbdaf0f0e615136bde06e0dffc68"
     },
     {
       "file": "PIOLC_VOL1_CHARTER_AND_PORTAL_SPEC.pdf",
       "path": "/workspace/piolc_charter/PIOLC_VOL1_CHARTER_AND_PORTAL_SPEC.pdf",
-      "bytes": 101155,
-      "sha256": "4bc0d4626f3f60f7b36e8b6869ea515d762af950fcbbc2f9c8df5057ef52cb94"
+      "bytes": 104952,
+      "sha256": "6872cf26923c609daa1f189918335ef7c99ce5d8bda07b9e74dfd1a2ec67ad24"
     }
   ],
-  "charter_pdf_pages": 8,
+  "charter_pdf_pages": 9,
   "charter_pdf_format": "Letter, dual-column (twocolumn) with full-spread table* tables; vector text, embedded fonts, 0 raster images",
   "aligned_standard": {
     "registry": "/workspace/hexad_spr_standard/HEXAD_SPR_STANDARD_QA_REGISTRY.json",
@@ -52,5 +52,7 @@
     "/workspace/hexad_spr_standard/": true,
     "/workspace/perfect_math_rev13_final_archive/": true
   },
-  "note": "This manifest does not hash itself."
+  "note": "This manifest does not hash itself.",
+  "former_publication_masthead": "Proceedings of the Interdomain Omni-Logic Colloquium (PIOLC)",
+  "dual_journal_incumbent_conference_model": "Every submission accepted through the PIOLCJC review tracks receives both a formal journal publication in Proceedings of the Interdomain Omni-Logic Colloquium Journal & Conference and an incumbent conference proceedings and presentation credit in the annual Interdomain Omni-Logic Colloquium Conference; Crossref DOI registration for both journal articles and conference proceedings records is administered under Unified Field Systems LLC."
 }
