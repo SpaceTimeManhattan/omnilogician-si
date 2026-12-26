@@ -22,7 +22,8 @@ a:hover{color:var(--gold)}
 .mast-top a{color:var(--slate);text-decoration:none}
 
 .mast-main{display:flex;align-items:center;gap:22px;padding:26px 0 22px}
-.emblem{flex:0 0 auto;width:78px;height:78px;display:block}
+.emblem{flex:0 0 auto;width:76px;height:76px;display:block;align-self:center;object-fit:contain}
+.mast-main>div{min-width:0}
 .mast-title{margin:0;font-family:var(--serif);font-weight:600;font-size:clamp(1.55rem,3.4vw,2.35rem);line-height:1.15;letter-spacing:-.005em}
 .mast-title a{color:var(--ink);text-decoration:none}
 .mast-sub{margin:6px 0 0;font-family:var(--serif);font-style:italic;color:var(--slate);font-size:1.02rem}
@@ -124,6 +125,7 @@ footer a{color:var(--navy)}
   .grid-2,.grid-4,footer .cols{grid-template-columns:1fr}
   .mast-main{gap:14px;padding:20px 0 16px}
   .emblem{width:56px;height:56px}
+  .mast-title{overflow-wrap:break-word}
   .bib-meta{grid-template-columns:1fr;gap:0}
   .bib-meta dt{margin-top:8px}
   .mast-top{flex-direction:column;align-items:flex-start;gap:2px}
