@@ -39,6 +39,7 @@
     <a href="#domains">Domains</a>
     <a href="#vol1">Volume 1, Issue 1</a>
     <a href="#transparency">Transparency</a>
+    <a href="#dual-column-standard">Submission Standard</a>
     <a href="#publisher">Publisher</a>
     </nav>
   </div>
@@ -49,7 +50,7 @@
   <span class="kicker">Mission &amp; Non-Dismissal Charter</span>
   <h2>A review path that verifies every part of a paper instead of rejecting it for its scope</h2>
   <p class="lede">PIOLCJC is Unified Field Systems LLC’s open interdomain verification and publication institution. Its mission is to give large, multi-domain system papers — manuscripts that carry formal mathematics, executable code, formal proofs, physical and empirical boundaries, and claims that cross several disciplines at once — a cross-disciplinary scholarly colloquium in which every part of the submission is checked.</p>
-  <div class="rule-callout"><strong>Founding rule: no submission is desk-rejected solely for crossing disciplinary boundaries.</strong> A submission is screened on whether its manuscript and figures are crisp vector PDFs, whether its code runs cleanly in a clean room, whether its claims are registered with an evidence class and a verdict, and whether its stated boundaries hold. Scope is never, by itself, a ground for rejection.</div>
+  <div class="rule-callout"><strong>Founding rule: no submission is desk-rejected solely for crossing disciplinary boundaries.</strong> A submission is screened on whether its manuscript and figures are <a href="#dual-column-standard">dual-column, 100% vector PDFs (0 raster images)</a>, whether its code runs cleanly in a clean room, whether its claims are registered with an evidence class and a verdict, and whether its stated boundaries hold. Scope is never, by itself, a ground for rejection.</div>
   <h3>Principles</h3>
   <ol>
     <li><strong>Verification before judgment.</strong> All code found in a submission is extracted and run before any verdict is written.</li>
@@ -96,7 +97,7 @@
       <h3>Synthetic Clean-Room Verification</h3>
       <p class="small muted">Automated synthetic peer review by the Super Intelligence (SI) clean-room verification engine.</p>
       <ul>
-        <li><strong>Mandatory Vector PDF Gate (<code>DSG-1</code>).</strong> Every manuscript and technical figure must be a crisp vector PDF: embedded fonts, selectable text, vector line art; no blurry rasterized figures and no unsearchable flat scans. A failure is returned for a vector PDF replacement, not rejected for scope.</li>
+        <li id="dsg-1"><strong>Mandatory Dual-Column, 100% Vector PDF Gate (<code>DSG-1</code>).</strong> Every manuscript must follow the <a href="#dual-column-standard">Dual-Column Manuscript Standard</a>, and every manuscript and technical figure must be a 100% vector PDF with 0 raster images: embedded fonts, selectable text, and vector line art; no rasterized figures and no unsearchable flat scans. A failure is returned for a compliant dual-column vector PDF replacement, not rejected for scope.</li>
         <li><strong>Executable Reproducibility Gate (<code>DSG-2</code>).</strong> The paper must be properly coded and pass clean-room execution, with a SHA-256 <code>reproducibility_manifest.json</code>.</li>
         <li><strong>6×6 36-pass code sweep.</strong> Six scan categories — fenced blocks; listings and appendices; inline snippets; pseudocode and equation-to-code; embedded and linked code; OCR of images — each scanned 6 times with a different method, for 36 passes per document, with a 6×6 count grid and deduplicated total reported before extracted code is run.</li>
         <li><strong>5-of-5 deliberate mutation-detection negative controls.</strong> Five deliberate mutations are injected into copies of the submission’s checks; the verification suite must detect all five.</li>
@@ -232,11 +233,30 @@
     </table>
   </div>
 
+  <div id="dual-column-standard" style="margin-top:26px;padding:22px 24px;background:var(--white);border:1px solid var(--rule-strong);border-top:3px double var(--gold);border-bottom:3px double var(--gold)">
+    <span class="kicker">PIOLCJC Editorial Board · Mandatory Submission Requirement</span>
+    <h3 style="font-family:var(--serif);font-size:1.35rem;line-height:1.3;margin:0 0 10px">Dual-Column Manuscript Standard</h3>
+    <p style="font-family:var(--serif);font-size:1.08rem">Every manuscript submitted to PIOLCJC must be typeset in the <strong>dual-column, 100% vector</strong> scholarly journal format. This standard applies to all submissions under both review tracks.</p>
+    <div class="grid-2" style="gap:8px 32px;border-top:1px solid var(--rule);padding-top:14px;font-family:var(--serif);text-align:left">
+      <div>
+        <p><strong>1. Page layout.</strong> US Letter (8.5 × 11 in.), portrait orientation, with justified body text set in two equal columns, read from left to right. Use the reference layout of the PIOLCJC Vol. 1 Charter: 10 pt serif body text, margins of 0.7 in. left and right and 0.75 in. top and bottom, and 0.28 in. between columns.</p>
+        <p><strong>2. Front matter and pagination.</strong> The title and journal masthead may span the full width of page 1. Place the required falsification gates on page 1. Use numbered sections and equations, a running journal header, and page numbers in the footer.</p>
+        <p><strong>3. Fully vector PDF.</strong> Submit a 100% vector PDF with <strong>0 raster images</strong>, embedded fonts, and selectable, searchable text. Scanned pages, screenshots, and rasterized figures are not accepted (<a href="#dsg-1">DSG-1</a>).</p>
+      </div>
+      <div>
+        <p><strong>4. Mathematics, figures, and tables.</strong> Set all inline and displayed mathematics in vector mathematical typography. Render all figures, diagrams, plots, and tables as vector elements, with numbered captions and cross-references.</p>
+        <p><strong>5. Full-width elements.</strong> Keep content within a single column by default. Span both columns only where necessary for large equations, tables, figures, or diagrams that cannot be presented legibly in one column.</p>
+        <p><strong>6. Reproducible submission bundle.</strong> Accompany the manuscript with all source code, data, and proof files needed for clean-room reproduction, and a <code>reproducibility_manifest.json</code> recording the byte size and SHA-256 of every file.</p>
+      </div>
+    </div>
+    <p class="small" style="margin:14px 0 0;border-top:1px solid var(--rule);padding-top:12px">A manuscript that does not meet this formatting standard is returned to the authors for correction before review proceeds. Formatting compliance does not replace either review track: Track 1 (<code>SYNTHETIC_VERIFIED</code>) and Track 2 (<code>AWAITING_HUMAN_REVIEW</code>) remain strictly separate. See the <a href="vol1/piolc-charter/">Vol. 1 Charter</a> for the reference layout.</p>
+  </div>
+
   <div class="grid-2" style="margin-top:22px">
     <div>
       <h3>How to submit a paper</h3>
       <ol class="small">
-        <li>Manuscript as a vector PDF (<code>DSG-1</code>), with all technical figures in vector form.</li>
+        <li><strong>Dual-column, 100% vector PDF (<code>DSG-1</code>), with 0 raster images.</strong> Follow the <a href="#dual-column-standard">Dual-Column Manuscript Standard</a>; all mathematics, technical figures, diagrams, and tables must be in vector form.</li>
         <li>All source code, data and proof files needed to replay the results.</li>
         <li><code>reproducibility_manifest.json</code> listing every file with byte size and SHA-256.</li>
         <li>Claim Register (<code>claim_register.json</code>) with one evidence class and one verdict per claim.</li>
