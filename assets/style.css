@@ -138,10 +138,10 @@ tr.total-row td{font-weight:700;background:#f8f7f3;border-top:2px solid var(--ru
 
 /* Full PIOLCJC logo lockup */
 .mast-main{display:block;position:relative}
-.mast-lockup{display:block;max-width:760px;width:100%;background:transparent;text-decoration:none}
-.mast-lockup img{max-width:760px;width:100%;height:auto;display:block;background:transparent}
+.mast-lockup{display:block;max-width:920px;width:100%;margin:0 auto;background:transparent;text-decoration:none}
+.mast-lockup img{max-width:100%;width:100%;height:auto;display:block;background:transparent}
 .mast-lockup:focus-visible{outline:2px solid var(--navy);outline-offset:5px}
-.mast-details{margin-top:14px}
+.mast-details{margin-top:14px;max-width:920px;margin-left:auto;margin-right:auto}
 .mast-details .mast-sub{margin-top:0}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
 @media (max-width:680px){
